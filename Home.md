@@ -4,7 +4,6 @@
 
 Meeting 1:
 Date: 31/01/2021 - 19:00
-* Ryan was not there 😔😔😔
 * features we want to implement
 * created userstories
 * updated readme
