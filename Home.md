@@ -16,5 +16,5 @@ Date: 14/02/2021 - 8:00 -
 Meeting Duration: one hour
 Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 * discussed the different features, and how to implement them with the technologies
-* discussed our current completed work (issue #1 and issue #3)
-* discussed about this upcoming week's work/sprint
+* reviewed our current completed work (issue #1 and issue #3)
+* planned about this upcoming week's work/sprint
