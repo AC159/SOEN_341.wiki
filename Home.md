@@ -4,7 +4,15 @@
 
 Meeting 1:
 Date: 31/01/2021 - 19:00
+Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 * features we want to implement
 * created userstories
 * updated readme
 * decided on the technologies we wanted to use for the project: Express.js, React, MongoDB
+
+Meeting 2:
+Date: 14/02/2021 - 8:00
+Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
+* discussed the different features, and how to implement them with the technologies
+* discussed our current completed work
+* discussed about this upcoming week's work/sprint
