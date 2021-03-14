@@ -18,3 +18,20 @@ Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 * discussed the different features, and how to implement them with the technologies
 * reviewed our current completed work (issue #1 and issue #3)
 * planned about this upcoming week's work/sprint
+
+Meeting 3: -
+Date: 03/03/2021 - 20:00
+Metting Duration: one hour - 
+Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
+* coordinated the backend and frontend routes together
+* reviewed our current completed work for sprint 3
+* planned this upcoming week's work
+* worked on the core features
+
+Meeting 4: -
+Date: 14/03/2021 - 20:00
+Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
+* checked all core features implementation
+* worked on the extra feature implementation
+* planned work for spring 3 - 4
+* decided on tests for TravisCI
