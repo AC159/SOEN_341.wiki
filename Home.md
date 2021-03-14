@@ -30,6 +30,7 @@ Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 
 Meeting 4: -
 Date: 14/03/2021 - 20:00
+Metting Duration: one hour - 
 Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 * checked all core features implementation
 * worked on the extra feature implementation
