@@ -1,0 +1,1 @@
+![Architecture Diagram](https://storage.googleapis.com/soen-341-instagram-pictures/architecture_diagram.png)
