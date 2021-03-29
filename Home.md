@@ -36,3 +36,11 @@ Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 * worked on the extra feature implementation
 * planned work for spring 3 - 4
 * decided on tests for TravisCI
+
+
+Meeting 4: -
+Date: 28/03/2021 - 20:00
+Metting Duration: one hour - 
+Attendees: Winkel, Nicholas, Kewen, Anastassy
+* planned the report + the presentation for the final sprint
+* discussed our tests for TravisCI
