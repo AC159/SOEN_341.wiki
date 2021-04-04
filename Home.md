@@ -44,3 +44,10 @@ Metting Duration: one hour -
 Attendees: Winkel, Nicholas, Kewen, Anastassy
 * planned the report + the presentation for the final sprint
 * discussed our tests for TravisCI
+
+Meeting 5: -
+Date: 04/04/2021 - 19:00
+Metting Duration: one hour - 
+Attendees: Winkel, Nicholas, Kewen, Anastassy, Ryan
+* prepared the presentation for the final sprint together
+* worked a bit on the final report
