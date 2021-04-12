@@ -51,3 +51,9 @@ Metting Duration: one hour -
 Attendees: Winkel, Nicholas, Kewen, Anastassy, Ryan
 * prepared the presentation for the final sprint together
 * worked a bit on the final report
+
+Meeting 5: -
+Date: 11/04/2021 - 19:00
+Metting Duration: one hour - 
+Attendees: Winkel, Nicholas, Kewen, Anastassy, Ryan
+* prepared the presentation for the final sprint together
