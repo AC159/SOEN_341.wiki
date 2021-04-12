@@ -21,7 +21,7 @@ Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 
 Meeting 3: -
 Date: 03/03/2021 - 20:00
-Metting Duration: one hour - 
+Meeting Duration: one hour - 
 Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 * coordinated the backend and frontend routes together
 * reviewed our current completed work for sprint 3
@@ -30,7 +30,7 @@ Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 
 Meeting 4: -
 Date: 14/03/2021 - 20:00
-Metting Duration: one hour - 
+Meeting Duration: one hour - 
 Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 * checked all core features implementation
 * worked on the extra feature implementation
@@ -40,20 +40,20 @@ Attendees: Winkel, Nicholas, Ryan, Kewen, Anastassy
 
 Meeting 4: -
 Date: 28/03/2021 - 20:00
-Metting Duration: one hour - 
+Meeting Duration: one hour - 
 Attendees: Winkel, Nicholas, Kewen, Anastassy
 * planned the report + the presentation for the final sprint
 * discussed our tests for TravisCI
 
 Meeting 5: -
 Date: 04/04/2021 - 19:00
-Metting Duration: one hour - 
+Meeting Duration: one hour - 
 Attendees: Winkel, Nicholas, Kewen, Anastassy, Ryan
 * prepared the presentation for the final sprint together
 * worked a bit on the final report
 
 Meeting 5: -
 Date: 11/04/2021 - 19:00
-Metting Duration: one hour - 
+Meeting Duration: one hour - 
 Attendees: Winkel, Nicholas, Kewen, Anastassy, Ryan
 * prepared the presentation for the final sprint together
