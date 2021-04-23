@@ -1,5 +1,5 @@
 ## Architecture Diagram of the Application Using the MVC Model & Class Diagram
 
-![Architecture Diagram (MVC)](https://i.imgur.com/lavbbU6.jpg)
+![Architecture Diagram (MVC)](https://i.imgur.com/pgwAJbc.jpg)
 
-![Class Diagram](https://i.imgur.com/3jRK0WE.jpg)
+![Class Diagram](https://i.imgur.com/ukCwUlW.jpg)
