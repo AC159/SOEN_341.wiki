@@ -1,3 +1,5 @@
 ## Architecture Diagram of the Application Using the MVC Model
 
-![Architecture Diagram](https://storage.googleapis.com/soen-341-instagram-pictures/architecture_diagram_updated.png)
+![Architecture Diagram (MVC)](https://i.imgur.com/lavbbU6.png)
+
+![Class Diagram] (https://i.imgur.com/3jRK0WE.png)
